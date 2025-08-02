@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": "02d4",
+      "name": "ali",
+      "email": "work@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "02d4",
+      "name": "ali",
+      "email": "work@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "02d4",
+      "name": "ali",
+      "email": "work@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "02d4",
+      "name": "ali",
+      "email": "work@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "e4bd",
+      "email": "khemirii",
+      "password": "123456789",
+      "name": "Ahmeddd"
+    },
+    {
+      "id": "02d4",
+      "name": "ali",
+      "email": "work@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "9b68",
+      "email": "azaza",
+      "password": "123456789",
+      "name": "ahmed"
+    },
+    {
+      "id": "3f92",
+      "email": "00",
+      "password": "",
+      "name": "azaza"
+    },
+    {
+      "id": "6037",
+      "email": "aaa",
+      "password": "aa",
+      "name": "aa"
+    }
+  ],
+  "restaurant": [
+    {
+      "name": "Le Gourmet",
+      "contact": "+216 71 123 456",
+      "address": "123 Rue de Paris, Tunis 30",
+      "id": "1"
+    },
+    {
+      "name": "Pizza Bella",
+      "contact": "+216 74 987 654 h",
+      "address": "45 Avenue Habib Bourguiba, Ariana cite ghazela",
+      "id": "2"
+    },
+    {
+      "name": "Café Medina",
+      "contact": "+216 77 112222",
+      "address": "8 Rue de la Kasbah, Kairouan",
+      "id": "3"
+    },
+    {
+      "name": "Grill House",
+      "contact": "+216 52 321 651",
+      "address": "Route de la Marsa, La Marsa",
+      "id": "4"
+    }
+  ]
+}
